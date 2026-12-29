@@ -1,0 +1,6 @@
+{
+  "slots": 2,
+  "reserve_mb": 1536,
+  "reserve_cpu": 50,
+  "reserve_disk_mb": 2048
+}

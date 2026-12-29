@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img" aria-labelledby="title desc">
+ <title id="title">Arzion</title>
+ <desc id="desc">The Arzion emblem and wordmark beside a desktop and laptop linked to the same coordinator.</desc>
+ <defs>
+  <pattern id="mesh" width="88" height="44" patternUnits="userSpaceOnUse">
+   <path d="M0 0 88 44M88 0 0 44" stroke="#22262B" stroke-width="1" fill="none"/>
+   <path d="M41 22h6m-3-3v6" stroke="#383E46"/>
+  </pattern>
+ </defs>
+ <rect width="1200" height="272" rx="12" fill="#0B0D10"/>
+ <path d="M872 0h328v272H632L480 196Z" fill="url(#mesh)"/>
+ <path d="M0 0h1200v272H0Z" fill="none" stroke="#2B3036" stroke-width="2"/>
+ <g color="#F5C518">
+  <g transform="translate(68 94) scale(1.42)">
+ <path fill="#F5C518" d="M32 1 64 57 44 48 32 25 20 48 0 57Z M32 34 43 54 32 49 21 54Z"/>
+</g>
+  <g transform="translate(186 112) scale(2)">
+ <g fill="#E6E8EB" fill-rule="evenodd">
+  <path d="M0 23 12 1H17L29 23H23.7L21.2 18.4H7.8L5.3 23ZM10 14.3 14.5 5.8 19 14.3Z"/>
+  <path d="M36 1H54.4L59 5.6V11.9L54.5 16.2 60 23H53.9L48.7 16.6H40.8V23H36ZM40.8 5.2V12.4H52.1L54.3 10.4V7.2L52.3 5.2Z"/>
+  <path d="M67 1H91V4.9L74 18.8H91V23H66.5V19.1L83.6 5.2H67Z"/>
+  <path d="M99 1H103.8V23H99Z"/>
+  <path d="M118 1H134L139 6V18L134 23H118L113 18V6ZM120 5.2 117.8 7.4V16.6L120 18.8H132L134.2 16.6V7.4L132 5.2Z"/>
+  <path d="M148 1H152.6L171.3 16.7V1H176V23H171.5L152.7 7.2V23H148Z"/>
+ </g>
+</g>
+  <g fill="none" stroke-linejoin="round">
+   <path d="m638 151 158 79 108-54 90 45 124-62" stroke="#3C4249" stroke-width="1.4" stroke-dasharray="5 5"/>
+   <path d="m682 135 108 54 80-40 100 50 120-60" stroke="#181B20" stroke-width="12"/>
+   <path d="m682 135 108 54 80-40 100 50 120-60" stroke="#B89524" stroke-width="2.5"/>
+   <path d="m728 158 32 16m247 6 32-16" stroke="#F5C518" stroke-width="4"/>
+   <path d="m781 189 9-5 9 5-9 5Zm180 10 9-5 9 5-9 5Z" fill="#F5C518" stroke="#0B0D10" stroke-width="2"/>
+  </g>
+  <g transform="translate(590 16) scale(1.1)" stroke-width="1.35" fill="none" stroke-linejoin="round">
+ <path d="m14 113 65-34 62 32-67 35Z" fill="#111316" stroke="#454B52"/>
+ <path d="m18 110 57-31 60 30-59 32Z" fill="#191C20" stroke="currentColor"/>
+ <path d="M29 36 88 6l44 22v78l-59 31-44-22Z" stroke="#7E8690" fill="#111316"/>
+ <path d="M29 36 88 6l44 22-59 31Z" stroke="#A0A7AF" fill="#2B3036"/>
+ <path d="m29 36 44 23v78l-44-22Z" stroke="#737B86" fill="#191D22"/>
+ <path d="m73 59 59-31v78l-59 31Z" stroke="#8B929B" fill="#111316"/>
+ <path d="m79 63 47-25v63l-47 25Z" stroke="#424950" fill="#1A1D21"/>
+ <path d="m83 66 39-21v15L83 81Zm0 20 39-21v13L83 99Zm0 18 39-21v14l-39 21Z" fill="#101215" stroke="#3C434C"/>
+ <path d="m89 69 26-14M89 74l26-14M89 89l26-14M89 94l26-14m-26 27 26-14m-26 19 26-14" stroke="#6A727C"/>
+ <path d="m43 36 44-23m-38 26 44-23m-38 29 45-25m-38 29 45-25m-39 28 44-25" stroke="#161A1E" stroke-width="2"/>
+ <path d="m34 44 33 17v68l-33-17Z" fill="#14161A" stroke="#454B54"/>
+ <path d="m38 51 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13m-24-9 24 13" stroke="#565D65"/>
+ <path d="m39 102 13 7m6 3 4 2" stroke="currentColor" stroke-width="2.4"/>
+ <path d="M73 60v76m56-104v71" stroke="#A3ABB5"/>
+ <path d="M75 66v27M52 46l20 10" stroke="currentColor" stroke-width="2"/>
+ <path d="m22 106-8 6 11 6m108-17 10 8-7 5m-70 27 9 5 12-6" stroke="currentColor" stroke-width="1.6"/>
+</g>
+  <g transform="translate(960 32) scale(1.04)" fill="none" stroke-width="1.35" stroke-linejoin="round">
+ <path d="M5 96 76 59l111 47-73 38Z" stroke="#515760" fill="#15181B"/>
+ <path d="m9 92 69-35 107 45-70 38Z" stroke="currentColor" fill="#1A1D21"/>
+ <path d="m13 91 68-35 98 48-67 35-99-44Z" fill="#101216" stroke="#8C929A"/>
+ <path d="m13 91 67-36 98 47-67 34Z" fill="#2B3036" stroke="#BDC1C6"/>
+ <path d="M13 90 3 17l5-3 100 43 10 75-7 4Z" fill="#1A1D21" stroke="#A9AFB8"/>
+ <path d="M13 90 3 17l99 44 9 75Z" fill="#111316" stroke="#676E79"/>
+ <path d="M18 87 10 26l87 39 7 61Z" stroke="#555D68" fill="#090A0C"/>
+ <g transform="matrix(1 .44 .13 1 17 36)">
+  <path d="M0 0h17m5 0h8M0 5h7m5 0h30" stroke="#7D8791" stroke-width="2"/>
+  <path d="M0 16h75M0 28h75M0 40h75" stroke="#242A30"/>
+  <path d="M0 13V46H76" stroke="#3C434B"/>
+  <path stroke="currentColor" stroke-width="2.6" d="M2 45V36M7 45V36M12 45V36M17 45V36M22 45V36M27 45V36M32 45V36M37 45V36M42 45V36M47 45V36M52 45V36M57 45V36M62 45V36M67 45V36M72 45V36"/>
+ </g>
+ <path d="m109 71 50 24-34 18-11-5Z" fill="#131619" stroke="#444D57"/>
+ <path d="m113 78 36 17m-35-11 30 14m-29-8 23 11m-22-5 15 8m-14-2 9 5" stroke="#68717C"/>
+ <path d="m135 112 14-7 11 5-14 8Zm-25 18 6-3m-1 8 16-8" stroke="#868E99"/>
+ <path d="m104 65 9 64m34-7 14-7" stroke="currentColor" stroke-width="2"/>
+</g>
+  <g transform="translate(764 98) scale(1.02)" fill="none" stroke-linejoin="round" stroke-width="1.25">
+ <defs>
+  <g id="az-slab">
+   <path d="m11 54 90-47h10l90 47v10l-90 48h-10L11 64z" fill="#111316" stroke="#59616B"/>
+   <path d="M11 54 101 7h10l90 47-90 48h-10z" fill="#1A1D21" stroke="#737C88"/>
+   <path d="m11 54 90 48v10L11 64z" fill="#262B31" stroke="#6A727B"/>
+   <path d="m201 54-90 48v10l90-48z" fill="#111316" stroke="#49515A"/>
+   <path d="m20 63 36 19m-36-16 30 16m32 14 12 6m25 0 37-20m24-12 13-7" stroke="#9299A3"/>
+   <path d="m132 99 28-15m4-2 9-5" stroke="#B89524" stroke-width="2.2"/>
+  </g>
+ </defs>
+ <path d="m2 99 104-55 104 55-104 56Z" stroke="#4B535E" stroke-dasharray="3 4"/>
+ <use href="#az-slab" y="36"/><use href="#az-slab" y="18"/><use href="#az-slab"/>
+ <path d="m12 54 89-47h10l89 47-89 48h-10Z" fill="#22272D" stroke="#ADB3BD"/>
+ <path d="m22 54 84-44 84 44-84 44Z" stroke="#454C55"/>
+ <path d="m47 55 59-31 59 31-59 31Z" fill="#131518" stroke="#626973"/>
+ <path d="m32 44-19 10 19 10m148 0 19-10-19-10M86 15l16-8h8l16 8m-40 79 16 8h8l16-8" stroke="#F5C518" stroke-width="2.5"/>
+ <path d="m106 30 35 38-21-5-14-17-14 17-21 5Z M106 52l12 16-12-3-12 3Z" fill="#F5C518"/>
+ <path d="m53 43 13-7m-10 9 15-8m76 37 12-6M50 64l14 7m-10-3 10 5m79-38 18 9" stroke="#9299A3"/>
+ <path d="m16 76 79 42m22 18 79-42" stroke="#F5C518" stroke-width="1.6"/>
+</g>
+ </g>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "slots": 1,
+  "reserve_mb": 2048,
+  "reserve_cpu": 100,
+  "reserve_disk_mb": 2048,
+  "protect_battery": true
+}

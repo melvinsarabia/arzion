@@ -1,0 +1,45 @@
+# Native and WebAssembly build output
+/target/
+/client/target/
+*.pdb
+*.exe
+
+# Local demos, installations and generated Git workspaces
+/arzion-demo/
+/relay-demo/
+/coordinator/
+/worker/
+/workers/
+/attempts/
+/spaces/
+/ports/
+/simulation/
+/checkpoints/
+/client/operator.key
+/client/origin.txt
+*.redb
+*.redb.*
+*.bundle
+*.log
+
+# Machine identities, provider configuration and local secrets
+*.key
+*.key.*
+*.pem
+*.p12
+*.pfx
+*.env
+.env
+.env.*
+devices.json
+devices.json.*
+worker.json
+worker.json.*
+origin.txt
+.cargo/credentials*
+
+# Local editor and OS state
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

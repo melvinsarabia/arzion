@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 148" fill="none" stroke-width="1.35" stroke-linejoin="round">
+ <path d="M5 96 76 59l111 47-73 38Z" stroke="#515760" fill="#15181B"/>
+ <path d="m9 92 69-35 107 45-70 38Z" stroke="currentColor" fill="#1A1D21"/>
+ <path d="m13 91 68-35 98 48-67 35-99-44Z" fill="#101216" stroke="#8C929A"/>
+ <path d="m13 91 67-36 98 47-67 34Z" fill="#2B3036" stroke="#BDC1C6"/>
+ <path d="M13 90 3 17l5-3 100 43 10 75-7 4Z" fill="#1A1D21" stroke="#A9AFB8"/>
+ <path d="M13 90 3 17l99 44 9 75Z" fill="#111316" stroke="#676E79"/>
+ <path d="M18 87 10 26l87 39 7 61Z" stroke="#555D68" fill="#090A0C"/>
+ <g transform="matrix(1 .44 .13 1 17 36)">
+  <path d="M0 0h17m5 0h8M0 5h7m5 0h30" stroke="#7D8791" stroke-width="2"/>
+  <path d="M0 16h75M0 28h75M0 40h75" stroke="#242A30"/>
+  <path d="M0 13V46H76" stroke="#3C434B"/>
+  {{SAMPLES}}
+ </g>
+ <path d="m109 71 50 24-34 18-11-5Z" fill="#131619" stroke="#444D57"/>
+ <path d="m113 78 36 17m-35-11 30 14m-29-8 23 11m-22-5 15 8m-14-2 9 5" stroke="#68717C"/>
+ <path d="m135 112 14-7 11 5-14 8Zm-25 18 6-3m-1 8 16-8" stroke="#868E99"/>
+ <path d="m104 65 9 64m34-7 14-7" stroke="currentColor" stroke-width="2"/>
+</svg>

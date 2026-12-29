@@ -1,0 +1,18 @@
+[Unit]
+Description=Arzion Forge on the laptop
+After=graphical-session-pre.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/arzion/worker
+EnvironmentFile=%h/.local/share/arzion/worker/connection.env
+Environment=PATH=%h/.local/bin:%h/.opencode/bin:%h/.cargo/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/.local/share/arzion/bin/arzion worker laptop
+Restart=on-failure
+RestartSec=8s
+UMask=0077
+# The local supervisor holds the job and can rejoin after a worker restart.
+KillMode=process
+
+[Install]
+WantedBy=graphical-session.target

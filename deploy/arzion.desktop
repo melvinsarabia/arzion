@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Arzion
+Comment=Open Arzion Deck
+Path=@HOME@/.local/share/arzion/client
+Exec="@HOME@/.local/share/arzion/bin/arzion" open
+Icon=@HOME@/.local/share/arzion/bin/arzion.png
+Terminal=false
+Categories=Development;
+StartupNotify=false
